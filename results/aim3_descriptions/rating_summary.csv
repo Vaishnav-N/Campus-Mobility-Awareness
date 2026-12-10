@@ -1,0 +1,4 @@
+method,scenes,correct,correct_%,mean_fluency_1to5
+Template,50,49,98.0,3.0
+Vision-language model (Qwen2-VL-2B),50,36,72.0,4.0
+Small model trained in this project,50,33,66.0,3.74

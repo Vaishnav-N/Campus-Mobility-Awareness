@@ -1,0 +1,23 @@
+# private
+roboflow_key.txt
+.env
+
+# environment and caches
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# large or downloaded data (see README for sources)
+datasets/*
+!datasets/facts2text/
+datasets/facts2text/*
+!datasets/facts2text/pairs_v3.jsonl
+videos/
+runs/
+models/
+*.mp4
+/yolo11s.pt
+
+# earlier report draft (the submitted report is docs/final_report.pdf)
+docs/report_source/

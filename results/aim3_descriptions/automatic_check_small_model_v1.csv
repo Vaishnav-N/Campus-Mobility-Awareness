@@ -1,0 +1,4 @@
+method,nothing_unsupported_%,nothing_left_out_%
+Template,100.0,100.0
+Vision-language model (Qwen2-VL-2B),67.1,60.0
+Small model trained in this project,42.9,54.3

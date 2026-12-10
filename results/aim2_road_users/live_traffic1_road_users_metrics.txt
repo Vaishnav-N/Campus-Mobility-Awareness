@@ -1,0 +1,13 @@
+Frames: 1800  (1920x1080 after resizing)
+Processing speed: 28.6 FPS (detect, track, find plate, read plate)
+End-to-end speed: 21.9 FPS (adds video decoding, drawing, saving and display)
+  detect_track: 14.1 ms per frame
+  plate_detect: 14.2 ms per frame
+  plate_read: 6.8 ms per frame
+Road users logged: 186 (from 384 raw tracks): 136 Car, 15 Person, 35 Truck
+Vehicles with plates to read (car, bus, truck): 171
+Vehicles with a visible plate: 53
+Vehicles with only a partial plate: 0
+Valid-read rate, all vehicles: 18.1%
+Valid-read rate, vehicles with a visible plate: 58.5%
+Read stability: 67.1%

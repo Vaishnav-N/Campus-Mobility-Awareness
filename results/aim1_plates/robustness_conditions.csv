@@ -1,0 +1,14 @@
+condition,severity,plate_read_%,exact_match_%,CER_%
+clean,0,97.7,84.7,5.2
+motion_blur,1,87.8,19.4,48.3
+motion_blur,2,56.8,2.3,80.9
+motion_blur,3,23.9,0.0,93.4
+low_resolution,1,97.3,74.3,8.9
+low_resolution,2,96.8,37.8,26.3
+low_resolution,3,93.7,15.8,56.0
+low_light,1,95.9,81.5,6.5
+low_light,2,78.4,61.3,25.4
+low_light,3,2.3,1.4,97.9
+glare,1,97.3,82.4,6.1
+glare,2,95.9,78.8,7.8
+glare,3,93.2,65.3,14.9

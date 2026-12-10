@@ -1,0 +1,6 @@
+method,exact_match_%,CER_%
+easyocr_full,9.9,67.6
+easyocr_gtbox,13.1,35.6
+fastplate_gtbox,86.5,2.2
+easyocr_detbox,13.1,37.4
+fastplate_detbox,84.7,5.2

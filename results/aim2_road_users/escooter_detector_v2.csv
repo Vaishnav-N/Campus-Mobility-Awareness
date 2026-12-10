@@ -1,0 +1,5 @@
+test set,precision,recall,mAP50,mAP50-95
+ridden scooters (Roboflow test),0.999,1.0,0.995,0.974
+parked scooters (Roboflow ETG test),0.819,0.791,0.864,0.629
+"parked scooters, street view (ScooterDet test)",0.919,0.2,0.254,0.161
+all three,0.965,0.888,0.955,0.864

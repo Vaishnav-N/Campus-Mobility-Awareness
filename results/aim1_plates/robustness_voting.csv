@@ -1,0 +1,3 @@
+method,plate_read_%,exact_match_%,CER_%
+single view (average of 5),90.3,50.9,25.8
+vote over 5 views,95.9,69.4,10.7
